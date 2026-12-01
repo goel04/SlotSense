@@ -1,0 +1,21 @@
+{
+  "total": 110521,
+  "attended": 88207,
+  "missed": 22314,
+  "rate": 20.18982817745044,
+  "weekday": {
+    "Friday": 21.23,
+    "Monday": 20.64,
+    "Saturday": 23.08,
+    "Thursday": 19.35,
+    "Tuesday": 20.09,
+    "Wednesday": 19.69
+  },
+  "waiting": {
+    "Same day": 4.65,
+    "1–7 days": 24.15,
+    "8–14 days": 30.47,
+    "15–30 days": 32.59,
+    "31+ days": 33.0
+  }
+}
